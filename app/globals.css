@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --font-ui-fallback: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-page-surface: #f0f0f0;
+  --color-surface: #ffffff;
+  --color-text-primary: #000000;
+  --color-text-muted: rgb(87 87 87 / 70%);
+  --color-link-muted: rgb(0 0 0 / 70%);
+  --color-hairline: #d2d2d2;
+  --color-control-fill: #0e0d0c;
+  --color-apple-pay: #353535;
+  --color-apple-pay-hairline: rgb(255 255 255 / 10%);
+
+  --radius-pill: 800px;
+  --radius-lg: 20px;
+  --radius-md: 10px;
+  --radius-full: 50%;
+
+  --shadow-add-to-bag: 0px 14px 17px rgb(0 0 0 / 3%);
+
+  --spacing-page-x: 10px;
+  --spacing-section: 10px;
+  --spacing-gallery-gap: 5px;
+  --spacing-action-gap: 5px;
+  --spacing-page-top: 20px;
+
+  --font-sans: var(--font-ui), var(--font-ui-fallback);
+}
+
+body {
+  background: #f0f0f0;
+  color: #000000;
+  font-family: var(--font-ui), "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.25;
+  letter-spacing: 0.2px;
+}
